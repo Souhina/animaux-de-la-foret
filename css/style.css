@@ -1,0 +1,53 @@
+body {
+  background-image: url(../images/bg.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+/*corps centré à 90% de largeur*/
+body {
+  max-width: 90%;
+  margin: auto;
+  justify-content: center;
+}
+
+/*h1 vert et centré*/
+h1 {
+  font-size: 36pt;
+  color: green;
+  text-align: center;
+}
+
+/*redimensionnement images*/
+[src] {
+  width: 250px;
+  height: 250px;
+  border: solid rgb(255, 255, 255);
+}
+
+/*animation*/
+img:hover
+{ transform: scale(1.4);
+ filter: brightness(1.2);
+position: absolute; z-index: 1;}
+ img{filter: sepia(1) ;
+  }
+
+/*responsive format tablette*/
+@media screen and (max-width: 1200px) {
+  h1 {font-size: 36;}
+  [src] {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+/*format smartphone*/
+@media screen and (max-width: 400px) { 
+  h1 {font-size: 24;}
+  [src] {
+    width: 150px;
+    height:150px;
+ } 
+}
+
